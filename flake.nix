@@ -38,6 +38,13 @@
       ref   = "r1.0.2.1";
       flake = false;
     };
+    base-plus-src-0-0-11-0 = {
+      type  = "github";
+      owner = "sixears";
+      repo  = "base-plus";
+      ref   = "r0.0.11.0";
+      flake = false;
+    };
     base0-src-0-0-5-0 = {
       type  = "github";
       owner = "sixears";
@@ -77,11 +84,11 @@
       ref   = "r1.1.8.0";
       flake = false;
     };
-    brian-src-0-0-3-0 = {
+    brian-src-0-0-3-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "brian";
-      ref   = "r0.0.3.0";
+      ref   = "r0.0.3.1";
       flake = false;
     };
     columnify-src-0-0-2-1 = {
@@ -172,25 +179,25 @@
 ##      path  = "/home/martyn/src/finite-list";
       flake = false;
     };
-    fpath-src-1-3-7-1 = {
+    fpath-src-1-3-9-0 = {
       type  = "github";
       owner = "sixears";
       repo  = "fpath";
-      ref   = "r1.3.7.1";
+      ref   = "r1.3.9.0";
       flake = false;
     };
-    fstat-src-1-0-4-0 = {
+    fstat-src-1-0-4-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "fstat";
-      ref   = "r1.0.4.0";
+      ref   = "r1.0.4.1";
       flake = false;
     };
-    handbrake-src-1-0-3-1 = {
+    handbrake-src-1-0-3-3 = {
       type  = "github";
       owner = "sixears";
       repo  = "handbrake";
-      ref   = "r1.0.3.1";
+      ref   = "r1.0.3.3";
       flake = false;
     };
     has-callstack-src-1-0-2-0 = {
@@ -200,11 +207,11 @@
       ref   = "r1.0.2.0";
       flake = false;
     };
-    hix-src-0-1-7-0 = {
+    hix-src-0-1-7-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "hix";
-      ref   = "r0.1.7.0";
+      ref   = "r0.1.7.1";
       flake = false;
     };
     http-plus-src-0-0-1-0 = {
@@ -242,11 +249,11 @@
       ref   = "r0.0.2.0";
       flake = false;
     };
-    log-plus-src-0-0-5-0 = {
+    log-plus-src-1-0-0-0 = {
       type  = "github";
       owner = "sixears";
       repo  = "log-plus";
-      ref   = "r0.0.5.0";
+      ref   = "r1.0.0.0";
       flake = false;
     };
     mac-address-src-0-0-1-0 = {
@@ -256,32 +263,32 @@
       ref   = "r0.0.1.0";
       flake = false;
     };
-    minfo-src-1-0-3-7 = {
+    minfo-src-1-0-3-8 = {
       type  = "github";
       owner = "sixears";
       repo  = "minfo";
-      ref   = "r1.0.3.7";
+      ref   = "r1.0.3.8";
       flake = false;
     };
-    mockio-cmds-inetutils-src-1-0-0-2 = {
+    mockio-cmds-inetutils-src-1-0-0-3 = {
       type  = "github";
       owner = "sixears";
       repo  = "mockio-cmds-inetutils";
-      ref   = "r1.0.0.2";
+      ref   = "r1.0.0.3";
       flake = false;
     };
-    mockio-cmds-rsync-src-1-0-0-1 = {
+    mockio-cmds-rsync-src-1-0-0-2 = {
       type  = "github";
       owner = "sixears";
       repo  = "mockio-cmds-rsync";
-      ref   = "r1.0.0.1";
+      ref   = "r1.0.0.2";
       flake = false;
     };
-    mockio-cmds-util-linux-src-1-0-1-3 = {
+    mockio-cmds-util-linux-src-1-0-1-4 = {
       type  = "github";
       owner = "sixears";
       repo  = "mockio-cmds-util-linux";
-      ref   = "r1.0.1.3";
+      ref   = "r1.0.1.4";
       flake = false;
     };
     mockio-src-0-0-6-0 = {
@@ -291,32 +298,32 @@
       ref   = "r0.0.6.0";
       flake = false;
     };
-    mockio-log-src-0-1-3-1 = {
+    mockio-log-src-0-1-3-2 = {
       type  = "github";
       owner = "sixears";
       repo  = "mockio-log";
-      ref   = "r0.1.3.1";
+      ref   = "r0.1.3.2";
       flake = false;
     };
-    mockio-plus-src-0-3-16-0 = {
+    mockio-plus-src-0-3-16-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "mockio-plus";
-      ref   = "r0.3.16.0";
+      ref   = "r0.3.16.1";
       flake = false;
     };
-    monaderror-io-src-1-2-8-0 = {
+    monaderror-io-src-1-3-2-0 = {
       type  = "github";
       owner = "sixears";
       repo  = "monaderror-io";
-      ref   = "r1.2.8.0";
+      ref   = "r1.3.2.0";
       flake = false;
     };
-    monadio-plus-src-2-6-8-0 = {
+    monadio-plus-src-2-6-9-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "monadio-plus";
-      ref   = "r2.6.8.0";
+      ref   = "r2.6.9.1";
       flake = false;
     };
     more-unicode-src-0-0-27-0 = {
@@ -384,11 +391,11 @@
       ref   = "r1.0.7.29";
       flake = false;
     };
-    pcre-src-0-1-6-0 = {
+    pcre-src-0-1-6-1 = {
       type  = "github";
       owner = "sixears";
       repo  = "pcre";
-      ref   = "r0.1.6.0";
+      ref   = "r0.1.6.1";
 ##      type  = "path";
 ##      path  = "/home/martyn/src/pcre";
       flake = false;
@@ -407,11 +414,11 @@
       ref   = "r1.0.1.32";
       flake = false;
     };
-    rename-src-0-0-1-2 = {
+    rename-src-0-0-1-3 = {
       type  = "github";
       owner = "sixears";
       repo  = "rename";
-      ref   = "r0.0.1.2";
+      ref   = "r0.0.1.3";
       flake = false;
     };
     single-src-0-0-1-0 = {
@@ -428,18 +435,18 @@
       ref   = "r1.0.0.7";
       flake = false;
     };
-    stdmain-src-1-6-4-1 = {
+    stdmain-src-1-6-4-2 = {
       type  = "github";
       owner = "sixears";
       repo  = "stdmain";
-      ref   = "r1.6.4.1";
+      ref   = "r1.6.4.2";
       flake = false;
     };
-    tasty-plus-src-1-5-4-0 = {
+    tasty-plus-src-1-5-6-0 = {
       type  = "github";
       owner = "sixears";
       repo  = "tasty-plus";
-      ref   = "r1.5.4.0";
+      ref   = "r1.5.6.0";
       flake = false;
     };
     textual-plus-src-1-1-4-0 = {
@@ -486,13 +493,13 @@
       ref   = "r0.0.0.1";
       flake = false;
     };
-    vidtools-src-0-0-2-0 = {
+    vidtools-src-0-0-2-1 = {
 ##      type = "path";
 ##      path = "/home/martyn/src/vidtools";
       type  = "github";
       owner = "sixears";
       repo  = "vidtools";
-      ref   = "r0.0.2.0";
+      ref   = "r0.0.2.1";
       flake = false;
     };
     yaml-plus-src-1-0-1-1 = {
@@ -509,12 +516,13 @@
             , acct-src-0-0-1-0
             , aeson-plus-src-0-0-0-1
             , atreus-src-1-0-2-1
+            , base-plus-src-0-0-11-0
             , base0-src-0-0-5-0
             , base0t-src-0-0-1-14
             , base1-src-0-0-12-0
             , base1t-src-0-0-6-0
             , boundedn-src-1-1-8-0
-            , brian-src-0-0-3-0
+            , brian-src-0-0-3-1
             , columnify-src-0-0-2-1
             , containers-plus-src-0-0-13-0
             , date-imprecise-src-1-0-1-0
@@ -527,27 +535,28 @@
             , exited-src-1-0-4-23
             , file-split-src-1-0-2-1
             , finite-list-src-0-0-1-0
-            , fpath-src-1-3-7-1
-            , fstat-src-1-0-4-0
-            , handbrake-src-1-0-3-1
+            , fpath-src-1-3-9-0
+            , fstat-src-1-0-4-1
+            , handbrake-src-1-0-3-3
             , has-callstack-src-1-0-2-0
-            , hix-src-0-1-7-0
+            , hix-src-0-1-7-1
             , hostsdb-src-0-1-1-4
+            , htinydns-src-0-1-1-3
             , http-plus-src-0-0-1-0
             , hxrandr-src-0-0-0-0
             , index-src-1-0-1-26
             , ip4-src-0-0-2-0
-            , log-plus-src-0-0-5-0
+            , log-plus-src-1-0-0-0
             , mac-address-src-0-0-1-0
-            , minfo-src-1-0-3-7
-            , mockio-cmds-inetutils-src-1-0-0-2
-            , mockio-cmds-rsync-src-1-0-0-1
-            , mockio-cmds-util-linux-src-1-0-1-3
+            , minfo-src-1-0-3-8
+            , mockio-cmds-inetutils-src-1-0-0-3
+            , mockio-cmds-rsync-src-1-0-0-2
+            , mockio-cmds-util-linux-src-1-0-1-4
             , mockio-src-0-0-6-0
-            , mockio-log-src-0-1-3-1
-            , mockio-plus-src-0-3-16-0
-            , monaderror-io-src-1-2-8-0
-            , monadio-plus-src-2-6-8-0
+            , mockio-log-src-0-1-3-2
+            , mockio-plus-src-0-3-16-1
+            , monaderror-io-src-1-3-2-0
+            , monadio-plus-src-2-6-9-1
             , more-unicode-src-0-0-27-0
             , natural-src-0-1-2-0
             , network-plus-src-0-0-1-0
@@ -557,20 +566,19 @@
             , parsec-plus-base-src-1-0-5-23
             , parsec-plus-src-1-1-1-44
             , parser-plus-src-1-0-7-29
-            , pcre-src-0-1-6-0
+            , pcre-src-0-1-6-1
             , proclib-src-3-2-4-0
             , quasiquoting-src-1-0-1-32
-            , rename-src-0-0-1-2
+            , rename-src-0-0-1-3
             , single-src-0-0-1-0
             , srt-adjust-src-1-0-0-7
-            , stdmain-src-1-6-4-1
-            , tasty-plus-src-1-5-4-0
+            , stdmain-src-1-6-4-2
+            , tasty-plus-src-1-5-6-0
             , textual-plus-src-1-1-4-0
             , tfmt-src-0-3-1-0
-            , htinydns-src-0-1-1-3
             , trifecta-plus-src-0-0-1-0
             , tuple-plus-src-0-0-1-0
-            , vidtools-src-0-0-2-0
+            , vidtools-src-0-0-2-1
             , while-src-0-0-0-1
             , yaml-plus-src-1-0-1-1
             }:
@@ -637,6 +645,22 @@
             # -- l0 ----------------------------------------
 
             l0 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
+              # -- atreus ------------------
+
+              atreus         = atreus-1-0;
+              atreus-1-0     = atreus-1-0-2-1;
+              atreus-1-0-2-1 = callPkg "atreus" "1.0.2.1" atreus-src-1-0-2-1 {
+                description = "draw diagram of atreus keyboard layout";
+                libDepends = h: with h; [
+                  aeson base base-unicode-symbols colour data-default
+                  data-textual diagrams-core diagrams-lib diagrams-svg lens
+                  mono-traversable mtl SVGFonts text-printer
+                ];
+              };
+
               # -- base0 ---------------
 
               base0-0-0-5-0 = callPkg "base0" "0.0.5.0" base0-src-0-0-5-0 {
@@ -650,6 +674,23 @@
 
               base0-0-0 = base0-0-0-5-0;
               base0 = base0-0-0;
+
+              # -- file-split --------------
+
+              file-split         = file-split-1-0;
+              file-split-1-0     = file-split-1-0-2-1;
+              file-split-1-0-2-1 =
+                callPkg "file-split" "1.0.2.1" file-split-src-1-0-2-1 {
+                  description = "write files from instructions on stdin";
+                  libDepends = h: with h; [
+                    base containers data-default directory lens mtl path text
+                    unix
+                  ];
+                  testDepends = h: with h; [
+                    base containers data-default directory mtl path tasty
+                    tasty-hunit text unix
+                  ];
+              };
 
               # -- more-unicode --------
 
@@ -679,11 +720,15 @@
 
               number-1-1      = number-1-1-2-14;
               number          = number-1-1;
-            };
+
+            }; # -- end of l0 ------------------------------
 
             # -- l1 ----------------------------------------
 
             l1 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
               # -- base0t -------------------
 
               base0t-0-0-1-14 =
@@ -699,7 +744,8 @@
 
               finite-list-0-0-1-0 =
                 callPkg "finite-list" "0.0.1.0" finite-list-src-0-0-1-0 {
-                  description = "Lists of finite length, as tuples of a single type";
+                  description =
+                    "Lists of finite length, as tuples of a single type";
                   libDepends = h: with h; [
                     base
 
@@ -741,11 +787,33 @@
 
               while-0-0       = while-0-0-0-1;
               while           = while-0-0;
-            };
+            }; # -- end of l1 ------------------------------
 
             # -- l2 -----------------------------------------
 
             l2 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
+              # -- monaderror-io -----------
+
+              monaderror-io          = monaderror-io-1-2;
+              monaderror-io-1-2      = monaderror-io-1-3-2-0;
+              monaderror-io-1-3-2-0 = callPkg "monaderror-io" "1.3.2.0"
+                                      monaderror-io-src-1-3-2-0 {
+                description = "An AsIOError class for compound errors, and some"
+                            + " MonadError handling utilities";
+                libDepends = h: with h; [
+                  markdown-unlit # for literate haskell compilation
+
+                  base deepseq lens mtl text-printer
+
+                  l0.base0 l0.more-unicode
+                  l1.has-callstack
+                ];
+                testDepends = h: with h; [ base ];
+              };
+
               # -- natural -----------------
 
               natural-0-1-2-0 =
@@ -756,17 +824,22 @@
                     lens mtl tasty tasty-hunit tasty-quickcheck text
                     text-printer
 
-                    l1.base0t l1.has-callstack l0.more-unicode l1.while
+                    l0.more-unicode
+
+                    l1.base0t l1.has-callstack l1.while
                   ];
                 };
 
               natural-0-1      = natural-0-1-2-0;
               natural          = natural-0-1;
-            };
+            }; # -- end of l2 ------------------------------
 
             # -- l3 -----------------------------------------
 
             l3 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
               # -- columnify -------------------
 
               columnify-0-0-2-1 =
@@ -807,42 +880,143 @@
 
               tfmt-0-3      = tfmt-0-3-1-0;
               tfmt          = tfmt-0-3;
-            };
+            }; # -- end of l3 ------------------------------
 
-            # ----------------------------------------------
+            # -- l4 -----------------------------------------
+
+            l4 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
+              # -- exited ------------------
+
+              exited          = exited-1-0;
+              exited-1-0      = exited-1-0-4-23;
+              exited-1-0-4-23 = callPkg "exited" "1.0.4.23" exited-src-1-0-4-23 {
+                description =
+                  "An Exited DataType to represent program exit better than ()";
+                libDepends = h: with h; [
+                  base base-unicode-symbols data-textual mtl
+
+                  l0.more-unicode
+                  l1.has-callstack
+                  l2.monaderror-io
+                ];
+                testDepends = h: with h; [ base ];
+              };
+
+              # -- fstat -------------------
+
+              fstat         = fstat-1-0;
+              fstat-1-0     = fstat-1-0-4-1;
+              fstat-1-0-4-1 = callPkg "fstat" "1.0.4.1" fstat-src-1-0-4-1 {
+                description = "Haskell version of C's struct stat";
+                libDepends = h: with h; [
+                  base base-unicode-symbols data-textual text text-printer time
+                  unix
+
+                  l3.tfmt
+                ];
+              };
+
+              # -- textual-plus ------------
+
+              textual-plus          = textual-plus-1-1;
+              textual-plus-1-1      = textual-plus-1-1-4-0;
+               textual-plus-1-1-4-0 =
+                 callPkg "textual-plus" "1.1.4.0" textual-plus-src-1-1-4-0 {
+                   description = "manage info.yaml";
+                   libDepends = h: with h; [
+                     base base-unicode-symbols bytestring data-textual deepseq
+                     mtl parsers tasty tasty-hunit tasty-quickcheck text
+                     text-printer
+
+                     l0.base0 l0.more-unicode
+                     l1.has-callstack
+                     l3.tfmt
+                   ];
+                };
+
+            }; # -- end of l4 ------------------------------
+
+            # -- l5 -----------------------------------------
+
+            l5 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
+              # -- base-plus -----------
+
+              base-plus         = base-plus-0-0;
+              base-plus-0-0     = base-plus-0-0-11-0;
+              base-plus-0-0-11-0 =
+                callPkg "base-plus" "0.0.11.0" base-plus-src-0-0-11-0 {
+                  description = "my additions to the base package";
+                  libDepends  = h: with h; [
+                    async base base-unicode-symbols containers lens
+                    optparse-applicative parsers prettyprinter tasty tasty-hunit
+                    text time trifecta unix
+
+                    l0.base0 l0.more-unicode
+                    l2.monaderror-io l2.natural
+                    l3.tfmt
+                    l4.textual-plus
+                  ];
+                };
+
+              # -- tasty-plus --------------
+
+              tasty-plus          = tasty-plus-1-5;
+              tasty-plus-1-5      = tasty-plus-1-5-6-0;
+              tasty-plus-1-5-6-0 =
+                callPkg "tasty-plus" "1.5.6.0" tasty-plus-src-1-5-6-0 {
+                  description = "Additional utilities for working with Tasty";
+                  libDepends = h: with h; [
+                    base base-unicode-symbols data-textual deepseq directory mtl
+                    optparse-applicative safe tasty tasty-hunit tasty-quickcheck
+                    temporary text text-printer
+
+                    l4.exited l0.more-unicode
+                  ];
+                  testDepends = h: with h; [ base optparse-applicative ];
+                };
+
+            }; # -- end of l5 ------------------------------
+
+
+            # -- l5 -----------------------------------------
+
+            l6 = rec {
+              # !!! don't forget to add new packages to the inherit lists at !!!
+              # !!! the end                                                  !!!
+
+              # -- index -------------------
+
+              index          = index-1-0;
+              index-1-0      = index-1-0-1-26;
+              index-1-0-1-26 = callPkg "index" "1.0.1.26" index-src-1-0-1-26 {
+                description = "Class for things that are indexable";
+                libDepends = h: with h; [
+                  base base-unicode-symbols hashable safe tasty tasty-hunit
+                  unordered-containers
+
+                  l0.more-unicode l5.tasty-plus
+                ];
+                testDepends = h: with h; [
+                  base base-unicode-symbols optparse-applicative
+
+                  l0.more-unicode
+                  l5.tasty-plus
+                ];
+              };
+
+            }; # -- end of l6 ------------------------------
+
+          # --------------------------------------------------------------------
 
           in rec {
 
           # -- L0 (no internal dependencies) ---------------
-
-          # -- atreus ------------------
-
-          atreus         = atreus-1-0;
-          atreus-1-0     = atreus-1-0-2-1;
-          atreus-1-0-2-1 = callPkg "atreus" "1.0.2.1" atreus-src-1-0-2-1 {
-            description = "draw diagram of atreus keyboard layout";
-            libDepends = h: with h; [
-              aeson base base-unicode-symbols colour data-default data-textual
-              diagrams-core diagrams-lib diagrams-svg lens mono-traversable mtl
-              SVGFonts text-printer
-            ];
-          };
-
-          # -- file-split --------------
-
-          file-split         = file-split-1-0;
-          file-split-1-0     = file-split-1-0-2-1;
-          file-split-1-0-2-1 =
-            callPkg "file-split" "1.0.2.1" file-split-src-1-0-2-1 {
-              description = "write files from instructions on stdin";
-              libDepends = h: with h; [
-                base containers data-default directory lens mtl path text unix
-              ];
-              testDepends = h: with h; [
-                base containers data-default directory mtl path tasty
-                tasty-hunit text unix
-              ];
-          };
 
           # -- hxrandr ------------------
 
@@ -902,60 +1076,7 @@
               libDepends = h: with h; [ base ];
             };
 
-          # -- L2 (internal dependencies on L1) ------------
-
-          natural = l2.natural;
-
-          # -- L3 (internal dependencies on L2) ------------
-
-          inherit (l3) columnify tfmt;
-#          columnify = l3.columnify;
-#          tfmt      = l3.tfmt;
-
-          # -- monaderror-io -----------
-
-          monaderror-io          = monaderror-io-1-2;
-          monaderror-io-1-2      = monaderror-io-1-2-8-0;
-          monaderror-io-1-2-8-0 = callPkg "monaderror-io" "1.2.8.0"
-                                  monaderror-io-src-1-2-8-0 {
-            description = "An AsIOError class for compound errors, and some MonadError handling utilities";
-            libDepends = h: with h; [
-              base deepseq lens mtl text-printer
-
-              l0.base0 l1.has-callstack l0.more-unicode
-            ];
-            testDepends = h: with h; [ base ];
-          };
-
           # -- L4 (internal dependencies on L3) ------------
-
-          # -- exited ------------------
-
-          exited          = exited-1-0;
-          exited-1-0      = exited-1-0-4-23;
-          exited-1-0-4-23 = callPkg "exited" "1.0.4.23" exited-src-1-0-4-23 {
-            description = "An Exited DataType, to represent program exit better than ()";
-            libDepends = h: with h; [
-              base base-unicode-symbols data-textual mtl
-
-              l1.has-callstack monaderror-io l0.more-unicode
-            ];
-            testDepends = h: with h; [ base ];
-          };
-
-          # -- fstat -------------------
-
-          fstat          = fstat-1-0;
-          fstat-1-0      = fstat-1-0-4-0;
-          fstat-1-0-4-0 = callPkg "fstat" "1.0.4.0" fstat-src-1-0-4-0 {
-            description = "Haskell version of C's struct stat";
-            libDepends = h: with h; [
-              base base-unicode-symbols data-textual text text-printer time
-              unix
-
-              l3.tfmt
-            ];
-          };
 
           # -- parsec-plus-base --------
 
@@ -968,24 +1089,9 @@
                 base base-unicode-symbols data-textual deepseq lens mtl parsec
                 text-printer
 
-                l1.has-callstack monaderror-io l0.more-unicode
+                l1.has-callstack l2.monaderror-io l0.more-unicode
               ];
               testDepends = h: with h; [ base ];
-            };
-
-          # -- textual-plus ------------
-
-          textual-plus          = textual-plus-1-1;
-          textual-plus-1-1      = textual-plus-1-1-4-0;
-           textual-plus-1-1-4-0 =
-             callPkg "textual-plus" "1.1.4.0" textual-plus-src-1-1-4-0 {
-               description = "manage info.yaml";
-               libDepends = h: with h; [
-                 base base-unicode-symbols bytestring data-textual deepseq mtl
-                 parsers tasty tasty-hunit tasty-quickcheck text text-printer
-
-                 l0.base0 l1.has-callstack l0.more-unicode l3.tfmt
-               ];
             };
 
           # -- L5 (internal dependencies on L4) ------------
@@ -1001,25 +1107,8 @@
                 base base-unicode-symbols data-default lens template-haskell
                 text
 
-                monaderror-io l0.more-unicode parsec-plus-base l3.tfmt
+                l2.monaderror-io l0.more-unicode parsec-plus-base l3.tfmt
               ];
-            };
-
-          # -- tasty-plus --------------
-
-          tasty-plus          = tasty-plus-1-5;
-          tasty-plus-1-5      = tasty-plus-1-5-4-0;
-          tasty-plus-1-5-4-0 =
-            callPkg "tasty-plus" "1.5.4.0" tasty-plus-src-1-5-4-0 {
-              description = "Additional utilities for working with Tasty";
-              libDepends = h: with h; [
-                base base-unicode-symbols data-textual deepseq directory mtl
-                optparse-applicative safe tasty tasty-hunit tasty-quickcheck
-                temporary text text-printer
-
-                exited l0.more-unicode
-              ];
-              testDepends = h: with h; [ base optparse-applicative ];
             };
 
           # -- L6 (internal dependencies on L5) ------------
@@ -1035,32 +1124,13 @@
               ghc-typelits-extra lens mtl QuickCheck tasty tasty-hunit
               tasty-quickcheck template-haskell validity
 
-              l0.more-unicode l0.number tasty-plus l3.tfmt
+              l0.more-unicode l0.number l5.tasty-plus l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty
               tasty-hunit
 
-              l0.more-unicode tasty-plus
-            ];
-          };
-
-          # -- index -------------------
-
-          index          = index-1-0;
-          index-1-0      = index-1-0-1-26;
-          index-1-0-1-26 = callPkg "index" "1.0.1.26" index-src-1-0-1-26 {
-            description = "Class for things that are indexable";
-            libDepends = h: with h; [
-              base base-unicode-symbols hashable safe tasty tasty-hunit
-              unordered-containers
-
-              l0.more-unicode tasty-plus
-            ];
-            testDepends = h: with h; [
-              base base-unicode-symbols optparse-applicative
-
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1078,7 +1148,7 @@
                 yaml
 
                 l0.more-unicode parsec-plus parsec-plus-base quasiquoting
-                tasty-plus textual-plus l3.tfmt
+                l5.tasty-plus l4.textual-plus l3.tfmt
               ];
               testDepends = h: with h; [ base tasty ];
             };
@@ -1092,7 +1162,11 @@
           base1-0-0-12-0 = callPkg "base1" "0.0.12.0" base1-src-0-0-12-0 {
             description = "Prelude replacement, incl. first-level local packages";
             libDepends = h: with h; [
-              l0.base0 l1.has-callstack index monaderror-io l0.more-unicode
+              l0.base0
+              l1.has-callstack
+              l6.index
+              l2.monaderror-io
+              l0.more-unicode
               l3.tfmt
             ];
           };
@@ -1120,7 +1194,7 @@
           base1t-0-0-6-0 = callPkg "base1t" "0.0.6.0" base1t-src-0-0-6-0 {
             description = "Prelude replacement, first-level local packages, "
                         + "incl. tests";
-            libDepends = h: with h; [ l1.base0t base1 tasty-plus ];
+            libDepends = h: with h; [ l1.base0t base1 l5.tasty-plus ];
           };
 
           # -- non-empty-containers ----
@@ -1134,10 +1208,10 @@
               libDepends = h: with h; [
                 base base-unicode-symbols base1 containers deepseq lens
                 mono-traversable l0.more-unicode QuickCheck tasty tasty-hunit
-                tasty-plus tasty-quickcheck template-haskell text text-printer
+                l5.tasty-plus tasty-quickcheck template-haskell text text-printer
                 unordered-containers
 
-                base1 l0.more-unicode tasty-plus
+                base1 l0.more-unicode l5.tasty-plus
               ];
               testDepends = h: with h; [ base tasty ];
             };
@@ -1158,8 +1232,8 @@
                   mono-traversable tasty tasty-hunit text-printer
                   unordered-containers
 
-                  base1 l0.more-unicode non-empty-containers tasty-plus
-                  textual-plus
+                  base1 l0.more-unicode non-empty-containers l5.tasty-plus
+                  l4.textual-plus
                 ];
                 testDepends = h: with h; [ base tasty ];
               };
@@ -1174,7 +1248,7 @@
               base containers data-textual deepseq lens mono-traversable mtl
               parsers template-haskell text text-printer unix
 
-              base1t parsec-plus-base quasiquoting tasty-plus
+              base1t parsec-plus-base quasiquoting l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1182,8 +1256,8 @@
           # -- fpath -------------------
 
           fpath          = fpath-1-3;
-          fpath-1-3      = fpath-1-3-7-1;
-          fpath-1-3-7-1 = callPkg "fpath" "1.3.7.1" fpath-src-1-3-7-1 {
+          fpath-1-3      = fpath-1-3-9-0;
+          fpath-1-3-9-0 = callPkg "fpath" "1.3.9.0" fpath-src-1-3-9-0 {
             description = "Strongly-typed file paths";
             libDepends = h: with h; [
               base base-unicode-symbols containers data-default data-textual
@@ -1193,8 +1267,14 @@
               tasty tasty-hunit tasty-quickcheck template-haskell temporary text
               text-printer th-lift-instances unix validity
 
-              base1t exited l1.has-callstack monaderror-io l0.more-unicode
-              non-empty-containers quasiquoting tasty-plus l3.tfmt
+              l0.more-unicode
+              l1.has-callstack
+              l2.monaderror-io
+              l3.tfmt
+              l5.base-plus
+              l4.exited
+
+              base1t non-empty-containers quasiquoting l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1210,7 +1290,7 @@
                 base base-unicode-symbols data-textual mono-traversable mtl
                 nonempty-containers parsec parsers tasty tasty-hunit
 
-                l0.more-unicode l2.natural non-empty-containers tasty-plus
+                l0.more-unicode l2.natural non-empty-containers l5.tasty-plus
               ];
               testDepends = h: with h; [ base tasty ];
             };
@@ -1228,12 +1308,12 @@
               tasty tasty-hunit tasty-quickcheck text text-printer
 
               boundedn l0.more-unicode non-empty-containers l0.number parser-plus
-              tasty-plus textual-plus l3.tfmt
+              l5.tasty-plus l4.textual-plus l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty tasty-hunit
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1248,7 +1328,7 @@
               base base-unicode-symbols data-textual lens mtl safe split tasty
               tasty-hunit
 
-              env-plus fpath monaderror-io monadio-plus l0.more-unicode tasty-plus
+              env-plus fpath l2.monaderror-io monadio-plus l0.more-unicode l5.tasty-plus
               l3.tfmt
             ];
             testDepends = h: with h; [ base tasty ];
@@ -1257,18 +1337,26 @@
           # -- monadio-plus ------------
 
           monadio-plus          = monadio-plus-2-6;
-          monadio-plus-2-6      = monadio-plus-2-6-8-0;
-          monadio-plus-2-6-8-0 =
-            callPkg "monadio-plus" "2.6.8.0" monadio-plus-src-2-6-8-0 {
-              description = "IO operations, using MonadIO & MonadError with AsIOError";
+          monadio-plus-2-6      = monadio-plus-2-6-9-1;
+          monadio-plus-2-6-9-1 =
+            callPkg "monadio-plus" "2.6.9.1" monadio-plus-src-2-6-9-1 {
+              description =
+                "IO operations, using MonadIO & MonadError with AsIOError";
               libDepends = h: with h; [
                 base base-unicode-symbols bytestring containers data-textual
                 deepseq directory exceptions filelock filepath lens mtl process
                 regex-pcre safe tasty tasty-hunit temporary text text-printer
                 time unix
 
-                base1t containers-plus env-plus exited fpath fstat monaderror-io
-                l0.more-unicode l2.natural non-empty-containers tasty-plus
+                base1t containers-plus env-plus fpath non-empty-containers
+
+                l0.more-unicode
+                l2.monaderror-io
+                l2.natural
+                l5.base-plus
+                l4.exited
+                l4.fstat
+                l5.tasty-plus
               ];
               testDepends = h: with h; [ base tasty ];
               postConfigure = ''
@@ -1286,7 +1374,7 @@
             libDepends = h: with h; [
               base base-unicode-symbols data-textual lens mtl parsec
 
-              base1t fpath monaderror-io monadio-plus parsec-plus-base
+              base1t fpath l2.monaderror-io monadio-plus parsec-plus-base
             ];
             testDepends = h: with h; [ base ];
           };
@@ -1300,7 +1388,7 @@
                 bytestring parsers prettyprinter tasty-hunit template-haskell
                 text trifecta
 
-                base1t fpath textual-plus
+                base1t fpath l4.textual-plus
               ];
             };
           trifecta-plus-0-0      = trifecta-plus-0-0-1-0;
@@ -1318,13 +1406,13 @@
               ListLike mtl scientific tasty tasty-hunit text text-printer
               utf8-string yaml
 
-              fpath l1.has-callstack monaderror-io l0.more-unicode l2.natural tasty-plus
+              fpath l1.has-callstack l2.monaderror-io l0.more-unicode l2.natural l5.tasty-plus
               l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty tasty-hunit
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1342,13 +1430,13 @@
               lens mtl parsers QuickCheck scientific tasty tasty-hunit
               tasty-quickcheck template-haskell text text-printer time yaml
 
-              boundedn monaderror-io l0.more-unicode l0.number parsec-plus parser-plus
-              quasiquoting tasty-plus l3.tfmt yaml-plus
+              boundedn l2.monaderror-io l0.more-unicode l0.number parsec-plus parser-plus
+              quasiquoting l5.tasty-plus l3.tfmt yaml-plus
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty tasty-hunit
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1362,8 +1450,8 @@
               base base-unicode-symbols data-textual deepseq dhall
               enclosed-exceptions lens mtl tasty tasty-hunit text text-printer
 
-              fpath l1.has-callstack monaderror-io monadio-plus l0.more-unicode
-              tasty-plus
+              fpath l1.has-callstack l2.monaderror-io monadio-plus l0.more-unicode
+              l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1378,7 +1466,7 @@
               libDepends = h: with h; [
                 base bytestring http-client http-client-tls text
 
-                base1 duration monaderror-io parsec-plus
+                base1 duration l2.monaderror-io parsec-plus
               ];
             };
 
@@ -1405,8 +1493,8 @@
           mockio-0-0-6-0 = callPkg "mockio" "0.0.6.0" mockio-src-0-0-6-0 {
             description = "Mock IO actions (e.g., for dry-runs)";
             libDepends = h: with h; [
-              base deepseq lens monaderror-io monadio-plus l0.more-unicode mtl tasty
-              tasty-hunit tasty-plus text
+              base deepseq lens l2.monaderror-io monadio-plus l0.more-unicode mtl tasty
+              tasty-hunit l5.tasty-plus text
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1422,7 +1510,7 @@
                 base data-textual extra lens nonempty-containers
                 optparse-applicative parsec parsers terminal-size text
 
-                base1 parsec-plus parser-plus textual-plus
+                base1 parsec-plus parser-plus l4.textual-plus
               ];
             };
 
@@ -1438,8 +1526,8 @@
               optparse-applicative path process safe streaming tasty tasty-hunit
               template-haskell text text-printer transformers unix
 
-              env-plus exited fpath l1.has-callstack monaderror-io monadio-plus
-              l0.more-unicode l2.natural optparse-plus parsec-plus tasty-plus l3.tfmt
+              env-plus l4.exited fpath l1.has-callstack l2.monaderror-io monadio-plus
+              l0.more-unicode l2.natural optparse-plus parsec-plus l5.tasty-plus l3.tfmt
             ];
             testDepends = h: with h; [ base tasty ];
             postConfigure = ''
@@ -1465,30 +1553,37 @@
               tasty-hunit template-haskell text text-printer yaml
 
               base1 l1.has-callstack ip4 l0.more-unicode non-empty-containers
-              proclib quasiquoting tasty-plus l3.tfmt
+              proclib quasiquoting l5.tasty-plus l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
           # -- log-plus ----------------
 
           log-plus         = log-plus-0-0;
-          log-plus-0-0     = log-plus-0-0-5-0;
-          log-plus-0-0-5-0 = callPkg "log-plus" "0.0.5.0" log-plus-src-0-0-5-0 {
+          log-plus-0-0     = log-plus-1-0-0-0;
+          log-plus-1-0-0-0 = callPkg "log-plus" "1.0.0.0" log-plus-src-1-0-0-0 {
             description = "Logging, the way I like it";
             libDepends = h: with h; [
-              async base base-unicode-symbols data-default data-textual deepseq
-              dlist exceptions lens logging-effect mono-traversable mtl
-              prettyprinter prettyprinter-ansi-terminal safe tasty tasty-hunit
-              terminal-size text text-printer time unix
+              async base base-unicode-symbols deepseq dlist exceptions extra
+              lens logging-effect mono-traversable mtl parsers prettyprinter
+              prettyprinter-ansi-terminal safe tasty tasty-hunit terminal-size
+              text text-printer time unix
 
-              l1.has-callstack fpath fstat monadio-plus l0.more-unicode
-              l2.natural optparse-plus parsec-plus parser-plus single tasty-plus
+              base1t fpath monadio-plus optparse-plus parsec-plus
+              parser-plus single
+
+              l0.more-unicode
+              l1.has-callstack
+              l2.natural
               l3.tfmt
+              l5.base-plus
+              l4.fstat
+              l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
             postConfigure = ''
@@ -1501,22 +1596,22 @@
           # -- minfo -------------------
 
           minfo         = minfo-1-0;
-          minfo-1-0     = minfo-1-0-3-7;
-          minfo-1-0-3-7 = callPkg "minfo" "1.0.3.7" minfo-src-1-0-3-7 {
+          minfo-1-0     = minfo-1-0-3-8;
+          minfo-1-0-3-8 = callPkg "minfo" "1.0.3.8" minfo-src-1-0-3-8 {
             description = "manage info.yaml";
             libDepends = h: with h; [
               aeson aeson-pretty base base-unicode-symbols bytestring
               data-textual lens mtl optparse-applicative scientific tasty
               tasty-hunit text text-printer vector yaml
 
-              date-imprecise fpath l1.has-callstack index monaderror-io
+              date-imprecise fpath l1.has-callstack l6.index l2.monaderror-io
               monadio-plus l0.more-unicode l2.natural non-empty-containers
-              optparse-plus tasty-plus l3.tfmt yaml-plus
+              optparse-plus l5.tasty-plus l3.tfmt yaml-plus
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty tasty-hunit
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1530,7 +1625,7 @@
               libDepends = h: with h; [
                 base base-unicode-symbols network-info
 
-                base1 duration http-plus ip4 monaderror-io parsec-plus-base
+                base1 duration http-plus ip4 l2.monaderror-io parsec-plus-base
               ];
             };
 
@@ -1547,14 +1642,14 @@
               QuickCheck tasty tasty-hunit tasty-quickcheck
               text text-printer
 
-              boundedn duration exited fpath monaderror-io monadio-plus
+              boundedn duration l4.exited fpath l2.monaderror-io monadio-plus
               l0.more-unicode non-empty-containers l0.number optparse-plus parsec-plus
-              parser-plus tasty-plus l3.tfmt
+              parser-plus l5.tasty-plus l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols optparse-applicative tasty tasty-hunit
 
-              l0.more-unicode tasty-plus
+              l0.more-unicode l5.tasty-plus
             ];
           };
 
@@ -1573,75 +1668,90 @@
               text text-printer unordered-containers yaml
 
               containers-plus dhall-plus domainnames equalish fpath
-              l1.has-callstack ip4 mac-address monaderror-io l0.more-unicode
-              non-empty-containers tasty-plus textual-plus l3.tfmt
+              l1.has-callstack ip4 mac-address l2.monaderror-io l0.more-unicode
+              non-empty-containers l5.tasty-plus l4.textual-plus l3.tfmt
             ];
             testDepends = h: with h; [
               base base-unicode-symbols l0.more-unicode optparse-applicative tasty
-              tasty-plus
+              l5.tasty-plus
             ];
           };
 
           # -- mockio-log --------------
 
           mockio-log         = mockio-log-0-1;
-          mockio-log-0-1     = mockio-log-0-1-3-1;
-          mockio-log-0-1-3-1 = callPkg "mockio-log" "0.1.3.1"
-                                       mockio-log-src-0-1-3-1 {
-            description = "Combined Mock IO actions with logging";
-            libDepends = h: with h; [
-              base base-unicode-symbols containers data-default data-textual
-              deepseq exceptions lens logging-effect mtl parsec prettyprinter
-              prettyprinter-ansi-terminal tasty tasty-hunit text text-printer
-              time
+          mockio-log-0-1     = mockio-log-0-1-3-2;
+          mockio-log-0-1-3-2 =
+            callPkg "mockio-log" "0.1.3.2" mockio-log-src-0-1-3-2 {
+              description = "Combined Mock IO actions with logging";
+              libDepends = h: with h; [
+                base base-unicode-symbols containers data-default data-textual
+                deepseq exceptions lens logging-effect mtl parsec prettyprinter
+                prettyprinter-ansi-terminal tasty tasty-hunit text text-printer
+                time
 
-              base1t containers-plus log-plus mockio monaderror-io monadio-plus
-              l0.more-unicode parsec-plus parser-plus tasty-plus l3.tfmt
-            ];
-            testDepends = h: with h; [ base tasty ];
-          };
+                base1t containers-plus log-plus mockio monadio-plus parsec-plus
+                parser-plus
+
+                l0.more-unicode
+                l2.monaderror-io
+                l3.tfmt
+                l5.tasty-plus
+              ];
+              testDepends = h: with h; [ base tasty ];
+            };
 
           # -- L14 (internal dependencies on L13) ----------
 
           # -- mockio-plus -------------
 
           mockio-plus          = mockio-plus-0-3;
-          mockio-plus-0-3      = mockio-plus-0-3-16-0;
-          mockio-plus-0-3-16-0 = callPkg "mockio-plus" "0.3.16.0"
-                                         mockio-plus-src-0-3-16-0 {
-            description = "MonadIO, Mocked, Logged, with Text";
-            libDepends = h: with h; [
-              base bytestring containers data-default data-textual directory
-              exceptions filelock lens logging-effect mtl prettyprinter process
-              safe tasty tasty-hunit text text-icu
+          mockio-plus-0-3      = mockio-plus-0-3-16-1;
+          mockio-plus-0-3-16-1 =
+            callPkg "mockio-plus" "0.3.16.1" mockio-plus-src-0-3-16-1 {
+              description = "MonadIO, Mocked, Logged, with Text";
+              libDepends = h: with h; [
+                base bytestring containers data-default data-textual directory
+                exceptions filelock lens logging-effect mtl prettyprinter
+                process safe tasty tasty-hunit text text-icu
 
-              base1t containers-plus env-plus fpath fstat log-plus mockio
-              mockio-log monaderror-io monadio-plus l0.more-unicode tasty-plus l3.tfmt
-            ];
-            testDepends = h: with h; [ base tasty ];
+                base1t containers-plus env-plus fpath mockio-log monadio-plus
 
-            postConfigure = ''
+                l0.more-unicode
+                l2.monaderror-io
+                l3.tfmt
+                l4.fstat
+                l5.tasty-plus
+              ];
+              testDepends = h: with h; [ base tasty ];
+
+              postConfigure = ''
               substitute proto/MockIOPlus/Paths.hs src/MockIOPlus/Paths.hs \
                 --replace __gnugrep__   ${pkgs.gnugrep}
             '';
-          };
+            };
 
           # -- L15 (internal dependencies on L14) ----------
 
           # -- stdmain -----------------
 
           stdmain          = stdmain-1-6;
-          stdmain-1-6      = stdmain-1-6-4-1;
-          stdmain-1-6-4-1 = callPkg "stdmain" "1.6.4.1" stdmain-src-1-6-4-1 {
+          stdmain-1-6      = stdmain-1-6-4-2;
+          stdmain-1-6-4-2 = callPkg "stdmain" "1.6.4.2" stdmain-src-1-6-4-2 {
             description = "standardized CLI wrapper";
             libDepends = h: with h; [
               aeson base bytestring deepseq lens logging-effect mtl
               optparse-applicative parsec prettyprinter tasty text text-printer
 
-              aeson-plus base1t containers-plus exited fpath fstat
-              log-plus mockio mockio-log mockio-plus monaderror-io monadio-plus
-              l2.natural optparse-plus parsec-plus parser-plus tasty-plus
-              textual-plus
+              aeson-plus base1t containers-plus fpath fstat log-plus mockio
+              mockio-log mockio-plus monadio-plus optparse-plus parsec-plus
+              parser-plus
+
+              l2.monaderror-io
+              l2.natural
+              l4.exited
+              l4.textual-plus
+              l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1660,10 +1770,10 @@
               safe tasty-hunit tasty-quickcheck template-haskell text
               text-printer time trifecta validity
 
-              base1t exited fpath l1.has-callstack log-plus mockio mockio-log
-              monaderror-io monadio-plus l0.more-unicode l2.natural optparse-plus
-              parsec-plus parser-plus quasiquoting stdmain tasty-plus
-              textual-plus l3.tfmt trifecta-plus
+              base1t l4.exited fpath l1.has-callstack log-plus mockio mockio-log
+              l2.monaderror-io monadio-plus l0.more-unicode l2.natural optparse-plus
+              parsec-plus parser-plus quasiquoting stdmain l5.tasty-plus
+              l4.textual-plus l3.tfmt trifecta-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
@@ -1671,9 +1781,9 @@
           # -- handbrake ---------------
 
           handbrake         = handbrake-1-0;
-          handbrake-1-0     = handbrake-1-0-3-1;
-          handbrake-1-0-3-1 = callPkg "handbrake" "1.0.3.1"
-                                      handbrake-src-1-0-3-1 {
+          handbrake-1-0     = handbrake-1-0-3-3;
+          handbrake-1-0-3-3 = callPkg "handbrake" "1.0.3.3"
+                                      handbrake-src-1-0-3-3 {
             description =
               "Haskell interface to HandBrakeCLI, and utility scripting";
             libDepends = h: with h; [
@@ -1681,9 +1791,9 @@
               mtl optparse-applicative parsers range tasty tasty-hunit text
               text-printer
 
-              fpath log-plus mockio mockio-log mockio-plus monaderror-io
+              fpath log-plus mockio mockio-log mockio-plus l2.monaderror-io
               monadio-plus l0.more-unicode l2.natural optparse-plus parsec-plus
-              parser-plus stdmain tasty-plus l3.tfmt
+              parser-plus stdmain l5.tasty-plus l3.tfmt
             ];
             testDepends = h: with h; [ base tasty ];
             postConfigure = ''
@@ -1694,7 +1804,7 @@
 
           # -- hix ------------------
 
-          hix-0-1-7-0 = callPkg "hix" "0.1.7.0" hix-src-0-1-7-0 {
+          hix-0-1-7-1 = callPkg "hix" "0.1.7.1" hix-src-0-1-7-1 {
             description = "nix library for haskell, with utilities";
             libDepends = h: with h; [
               aeson base bytestring containers data-textual deepseq lens
@@ -1702,8 +1812,8 @@
               safe text text-printer
 
               aeson-plus base1t l3.columnify env-plus fpath log-plus mockio
-              mockio-log mockio-plus monaderror-io monadio-plus mono-traversable
-              l0.more-unicode optparse-plus stdmain textual-plus tuple-plus
+              mockio-log mockio-plus l2.monaderror-io monadio-plus mono-traversable
+              l0.more-unicode optparse-plus stdmain l4.textual-plus tuple-plus
             ];
 
             postConfigure = ''
@@ -1716,14 +1826,14 @@
               '';
           };
 
-          hix-0-1     = hix-0-1-7-0;
+          hix-0-1     = hix-0-1-7-1;
           hix         = hix-0-1;
 
           # -- mockio-cmds-inetutils ---
 
-          mockio-cmds-inetutils-1-0-0-2 =
-            callPkg "mockio-cmds-inetutils" "1.0.0.2"
-                    mockio-cmds-inetutils-src-1-0-0-2 {
+          mockio-cmds-inetutils-1-0-0-3 =
+            callPkg "mockio-cmds-inetutils" "1.0.0.3"
+                    mockio-cmds-inetutils-src-1-0-0-3 {
             description = "MockIO wrappers for inetutils cmds";
             libDepends = h: with h; [
               data-textual lens logging-effect mtl safe text
@@ -1741,16 +1851,16 @@
             '';
           };
 
-          mockio-cmds-inetutils-1-0     = mockio-cmds-inetutils-1-0-0-2;
+          mockio-cmds-inetutils-1-0     = mockio-cmds-inetutils-1-0-0-3;
           mockio-cmds-inetutils         = mockio-cmds-inetutils-1-0;
 
           # -- mockio-cmds-rsync -------
 
           mockio-cmds-rsync         = mockio-cmds-rsync-1-0;
-          mockio-cmds-rsync-1-0     = mockio-cmds-rsync-1-0-0-1;
-          mockio-cmds-rsync-1-0-0-1 =
-            callPkg "mockio-cmds-rsync" "1.0.0.1"
-                    mockio-cmds-rsync-src-1-0-0-1 {
+          mockio-cmds-rsync-1-0     = mockio-cmds-rsync-1-0-0-2;
+          mockio-cmds-rsync-1-0-0-2 =
+            callPkg "mockio-cmds-rsync" "1.0.0.2"
+                    mockio-cmds-rsync-src-1-0-0-2 {
               description = "MockIO wrappers for rsync";
               libDepends = h: with h; [
                 base base1t containers deepseq lens logging-effect mtl safe
@@ -1770,10 +1880,10 @@
           # -- mockio-cmds-util-linux --
 
           mockio-cmds-util-linux         = mockio-cmds-util-linux-1-0;
-          mockio-cmds-util-linux-1-0     = mockio-cmds-util-linux-1-0-1-3;
-          mockio-cmds-util-linux-1-0-1-3 =
-            callPkg "mockio-cmds-util-linux" "1.0.1.3"
-                    mockio-cmds-util-linux-src-1-0-1-3 {
+          mockio-cmds-util-linux-1-0     = mockio-cmds-util-linux-1-0-1-4;
+          mockio-cmds-util-linux-1-0-1-4 =
+            callPkg "mockio-cmds-util-linux" "1.0.1.4"
+                    mockio-cmds-util-linux-src-1-0-1-4 {
               description = "MockIO wrappers for util-linux cmds";
               libDepends = h: with h; [
                 aeson base bytestring lens logging-effect mtl parsec parsers
@@ -1796,15 +1906,15 @@
           # -- pcre --------------------
 
           pcre         = pcre-0-0;
-          pcre-0-0     = pcre-0-1-6-0;
-          pcre-0-1-6-0 = callPkg "pcre" "0.1.6.0" pcre-src-0-1-6-0 {
+          pcre-0-0     = pcre-0-1-6-1;
+          pcre-0-1-6-1 = callPkg "pcre" "0.1.6.1" pcre-src-0-1-6-1 {
             description =
               "handle PCRE-based REs, including textual replacements";
             libDepends = h: with h; [
               array base hashable lens parsec parsers regex regex-with-pcre
               template-haskell text text-printer unordered-containers
 
-              base1t fpath monaderror-io log-plus mockio-plus monadio-plus
+              base1t fpath l2.monaderror-io log-plus mockio-plus monadio-plus
               natural optparse-plus parsec-plus-base parsec-plus parser-plus
               quasiquoting stdmain
             ];
@@ -1823,8 +1933,8 @@
               text-printer unordered-containers
 
               dhall-plus domainnames fpath l1.has-callstack hostsdb ip4 mac-address
-              monaderror-io monadio-plus l0.more-unicode l2.natural proclib stdmain
-              tasty-plus l3.tfmt
+              l2.monaderror-io monadio-plus l0.more-unicode l2.natural proclib stdmain
+              l5.tasty-plus l3.tfmt
             ];
 
             postConfigure = ''
@@ -1839,16 +1949,16 @@
             testDepends = h: with h; [
               base base-unicode-symbols lens
 
-              monaderror-io l0.more-unicode l2.natural
-              optparse-applicative proclib tasty tasty-plus
+              l2.monaderror-io l0.more-unicode l2.natural
+              optparse-applicative proclib tasty l5.tasty-plus
             ];
           };
 
           # -- vidtools ----------------
 
           vidtools         = vidtools-0-0;
-          vidtools-0-0     = vidtools-0-0-2-0;
-          vidtools-0-0-2-0 = callPkg "vidtools" "0.0.2.0" vidtools-src-0-0-2-0 {
+          vidtools-0-0     = vidtools-0-0-2-1;
+          vidtools-0-0-2-1 = callPkg "vidtools" "0.0.2.1" vidtools-src-0-0-2-1 {
             description = "tools for working with videos";
             libDepends = h: with h; [
               aeson base base-unicode-symbols bytestring containers data-textual
@@ -1858,8 +1968,8 @@
 
               aeson-plus base1 containers-plus duration env-plus l1.finite-list
               fpath fstat log-plus mockio mockio-log mockio-plus monadio-plus
-              l0.more-unicode natural optparse-plus stdmain tasty-plus
-              textual-plus trifecta-plus
+              l0.more-unicode natural optparse-plus stdmain l5.tasty-plus
+              l4.textual-plus trifecta-plus
             ];
 
             postConfigure = ''
@@ -1881,8 +1991,8 @@
           # -- brian -------------------
 
           brian         = brian-0-0;
-          brian-0-0     = brian-0-0-3-0;
-          brian-0-0-3-0 = callPkg "brian" "0.0.3.0" brian-src-0-0-3-0 {
+          brian-0-0     = brian-0-0-3-1;
+          brian-0-0-3-1 = callPkg "brian" "0.0.3.1" brian-src-0-0-3-1 {
             description = "a life with Brian";
             libDepends = h: with h; [
               data-textual HTTP lens logging-effect mtl optparse-applicative
@@ -1890,33 +2000,38 @@
               split sqlite-simple tagsoup tasty-hunit text text-printer time
               trifecta word-wrap
 
-              base1t fpath log-plus mockio-log monaderror-io monadio-plus
-              l2.natural optparse-plus parser-plus pcre stdmain tasty-plus
-              textual-plus trifecta-plus
+              base1t fpath log-plus mockio-log l2.monaderror-io monadio-plus
+              l2.natural optparse-plus parser-plus pcre stdmain l5.tasty-plus
+              l4.textual-plus trifecta-plus
             ]; };
 
           # -- rename ------------------
 
           rename         = rename-0-0;
-          rename-0-0     = rename-0-0-1-2;
-          rename-0-0-1-2 = callPkg "rename" "0.0.1.2" rename-src-0-0-1-2 {
+          rename-0-0     = rename-0-0-1-3;
+          rename-0-0-1-3 = callPkg "rename" "0.0.1.3" rename-src-0-0-1-3 {
             description = "rename files according to regular expressions";
             libDepends = h: with h; [
               base containers extra logging-effect optparse-applicative parsec
               parsers tasty-hunit text
 
               base1t containers-plus env-fpath env-plus fpath log-plus
-              mockio-log mockio-plus monaderror-io monadio-plus l2.natural
+              mockio-log mockio-plus l2.monaderror-io monadio-plus l2.natural
               non-empty-containers optparse-plus parsec-plus-base parsec-plus
-              parser-plus pcre stdmain tasty-plus
+              parser-plus pcre stdmain l5.tasty-plus
             ];
             testDepends = h: with h; [ base tasty ];
           };
 
-          inherit (l0) base0 more-unicode number;
-          inherit (l1) finite-list;
-
           # END OF PACKAGES ----------------------------------------------------
+
+          inherit (l0) atreus base0 file-split more-unicode number;
+          inherit (l1) finite-list;
+          inherit (l2) monaderror-io natural;
+          inherit (l3) columnify tfmt;
+          inherit (l4) exited fstat textual-plus;
+          inherit (l5) base-plus tasty-plus;
+          inherit (l6) index;
         }
         ; # packages = rec { ...
 

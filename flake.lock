@@ -51,6 +51,23 @@
         "type": "github"
       }
     },
+    "base-plus-src-0-0-11-0": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798498117,
+        "narHash": "sha256-Ul9lASLNGDq6qrWEcfigEpBeeQer50HWjlAzK8qUmeg=",
+        "owner": "sixears",
+        "repo": "base-plus",
+        "rev": "91e8db73e0dbe4e62999ee319977ede57a90cc8d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sixears",
+        "ref": "r0.0.11.0",
+        "repo": "base-plus",
+        "type": "github"
+      }
+    },
     "base0-src-0-0-5-0": {
       "flake": false,
       "locked": {
@@ -136,19 +153,19 @@
         "type": "github"
       }
     },
-    "brian-src-0-0-3-0": {
+    "brian-src-0-0-3-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1733214410,
-        "narHash": "sha256-9rjSV0HdOAAzTfh55t3cC04I+hw/RvinCx9IIiHFtvk=",
+        "lastModified": 1798715475,
+        "narHash": "sha256-b/lO8Z7EjdfxjxpHLGBCRCS/RVOe4clk5k/C2L/KApU=",
         "owner": "sixears",
         "repo": "brian",
-        "rev": "8c3a3a961c78d3a3dd22003a305fd356fdfd5a57",
+        "rev": "709a2f474bd72c2820d53f8d9fd6e4899dc76f6f",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.0.3.0",
+        "ref": "r0.0.3.1",
         "repo": "brian",
         "type": "github"
       }
@@ -373,53 +390,53 @@
         "type": "github"
       }
     },
-    "fpath-src-1-3-7-1": {
+    "fpath-src-1-3-9-0": {
       "flake": false,
       "locked": {
-        "lastModified": 1788711848,
-        "narHash": "sha256-eWkCBG5uj+d2eOlB5Dvu9OkOM/tAsegKYimG9/MrIVs=",
+        "lastModified": 1792504811,
+        "narHash": "sha256-B5U1pRKKS4Fwh0+bIhNG/3v0e+YTBsvwRFSPiqR84zw=",
         "owner": "sixears",
         "repo": "fpath",
-        "rev": "9aa74d9860b608953d0a4aaf23bb8f8273968ff9",
+        "rev": "1952ae51fa37650c8349aad6c4f51ac7a07742cf",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.3.7.1",
+        "ref": "r1.3.9.0",
         "repo": "fpath",
         "type": "github"
       }
     },
-    "fstat-src-1-0-4-0": {
+    "fstat-src-1-0-4-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1787826972,
-        "narHash": "sha256-S8dkU9hbuYOlzY2LFy69frFAaQNWSnuXg7RAgBl3weM=",
+        "lastModified": 1796967356,
+        "narHash": "sha256-OrGyh18U9NgDDcYQZq+QTv06NAnzl0iC6dzeQh/5d7k=",
         "owner": "sixears",
         "repo": "fstat",
-        "rev": "373683c90c57b384acacae710286a5986a6ce7bf",
+        "rev": "10502b46abb237001eed4c4f6393c5df1afe63c3",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.0.4.0",
+        "ref": "r1.0.4.1",
         "repo": "fstat",
         "type": "github"
       }
     },
-    "handbrake-src-1-0-3-1": {
+    "handbrake-src-1-0-3-3": {
       "flake": false,
       "locked": {
-        "lastModified": 1688995168,
-        "narHash": "sha256-xUMULiVoFbQyHsmqhWQBAGD0bHUHJhoCO28qqx6z9y8=",
+        "lastModified": 1798670256,
+        "narHash": "sha256-XcV0EKa4yflP8rt0kStxb2mwtSHbfCpoc0EujmXV9Zs=",
         "owner": "sixears",
         "repo": "handbrake",
-        "rev": "716b847805c17b475b81312976a31e9e6f6629d5",
+        "rev": "2a7542fefbaaebd97d8573afc554f7a621c5538c",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.0.3.1",
+        "ref": "r1.0.3.3",
         "repo": "handbrake",
         "type": "github"
       }
@@ -441,19 +458,19 @@
         "type": "github"
       }
     },
-    "hix-src-0-1-7-0": {
+    "hix-src-0-1-7-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1783447272,
-        "narHash": "sha256-qZeueeysCuC3LRCzl3l4bWnJjdWn9Pc1b7Vu41rY5yM=",
+        "lastModified": 1798667438,
+        "narHash": "sha256-povdVybb0EiYIRYqcfu+owh9JYvo/gyGJ/wh20p0+jg=",
         "owner": "sixears",
         "repo": "hix",
-        "rev": "d946f4703e72259ceca38eff936cfeb53c87a325",
+        "rev": "0a2829e54f4db7a2a633b62aea3de08b9c7cc5b5",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.1.7.0",
+        "ref": "r0.1.7.1",
         "repo": "hix",
         "type": "github"
       }
@@ -560,19 +577,19 @@
         "type": "github"
       }
     },
-    "log-plus-src-0-0-5-0": {
+    "log-plus-src-1-0-0-0": {
       "flake": false,
       "locked": {
-        "lastModified": 1788714502,
-        "narHash": "sha256-lQz0JdDgSCS5/RxkXtYS3aMteRAWWn5eQhM/D9JxctI=",
+        "lastModified": 1798559895,
+        "narHash": "sha256-o41TxjbP6qBQfMY6ikReacYBDe/3IWCdCdL/3tJnt2A=",
         "owner": "sixears",
         "repo": "log-plus",
-        "rev": "78028f54ab2a0dcbeb156b31490e3bea6b7bc9db",
+        "rev": "87876aeaee00e26d6f5c3ea22979e2f22d3df880",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.0.5.0",
+        "ref": "r1.0.0.0",
         "repo": "log-plus",
         "type": "github"
       }
@@ -594,104 +611,104 @@
         "type": "github"
       }
     },
-    "minfo-src-1-0-3-7": {
+    "minfo-src-1-0-3-8": {
       "flake": false,
       "locked": {
-        "lastModified": 1670189669,
-        "narHash": "sha256-0phEaC9K9S7XgRiDqxECuCnAhIXIoyAupD84cGDs1Yw=",
+        "lastModified": 1798726501,
+        "narHash": "sha256-gIu1v36UdRY9caWmqaVsqdTVJl3wkSnc6W7FEtl5uWU=",
         "owner": "sixears",
         "repo": "minfo",
-        "rev": "14f33209eec25818effa003363e850a90e56be2c",
+        "rev": "2f9d6a87fa2d5212f1ad8833195ca1def6862389",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.0.3.7",
+        "ref": "r1.0.3.8",
         "repo": "minfo",
         "type": "github"
       }
     },
-    "mockio-cmds-inetutils-src-1-0-0-2": {
+    "mockio-cmds-inetutils-src-1-0-0-3": {
       "flake": false,
       "locked": {
-        "lastModified": 1757363099,
-        "narHash": "sha256-Akbf2jiPM2YUhpk82Ps9hcf804TCbdb850BeaoWlF6c=",
+        "lastModified": 1798669554,
+        "narHash": "sha256-wZnv3TEv5wKiQeRRnhL4L2OeoLu+eIEH1pPF6/hmzbs=",
         "owner": "sixears",
         "repo": "mockio-cmds-inetutils",
-        "rev": "6c9971774e9fc0c117afd3d228c7f13a03d40403",
+        "rev": "63be42c9fee98cea52f6c058f20aedf0a3aedf3f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sixears",
+        "ref": "r1.0.0.3",
+        "repo": "mockio-cmds-inetutils",
+        "type": "github"
+      }
+    },
+    "mockio-cmds-rsync-src-1-0-0-2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798669150,
+        "narHash": "sha256-P0fr+JaVvLVhJW6U4IKAbVs1N5XmMKBzKD12kwSD8+c=",
+        "owner": "sixears",
+        "repo": "mockio-cmds-rsync",
+        "rev": "860b674bc2afc4598ecd973f5dd2c2909441ed15",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
         "ref": "r1.0.0.2",
-        "repo": "mockio-cmds-inetutils",
-        "type": "github"
-      }
-    },
-    "mockio-cmds-rsync-src-1-0-0-1": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1680364192,
-        "narHash": "sha256-ZhH70THKl6v13qbe7bMDDo9+/0rPsK9B9U8hBc5b3U4=",
-        "owner": "sixears",
-        "repo": "mockio-cmds-rsync",
-        "rev": "b33e4264bb3536707764894e9b09382951b771f2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "sixears",
-        "ref": "r1.0.0.1",
         "repo": "mockio-cmds-rsync",
         "type": "github"
       }
     },
-    "mockio-cmds-util-linux-src-1-0-1-3": {
+    "mockio-cmds-util-linux-src-1-0-1-4": {
       "flake": false,
       "locked": {
-        "lastModified": 1657401334,
-        "narHash": "sha256-F9RtTvADP9h+jcsGgoiu1PuGyeoKIF8dU9k17h3m3kY=",
+        "lastModified": 1798666855,
+        "narHash": "sha256-Yg1/omOATMdrSrcTNsxYxunuFH/cq+huaPM946bpiuE=",
         "owner": "sixears",
         "repo": "mockio-cmds-util-linux",
-        "rev": "ea0cc0c4afb7a553166f61c56da82dc40dc86aa6",
+        "rev": "0c7bcb61e964fec1d494ec1617ac5b97767e57d4",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.0.1.3",
+        "ref": "r1.0.1.4",
         "repo": "mockio-cmds-util-linux",
         "type": "github"
       }
     },
-    "mockio-log-src-0-1-3-1": {
+    "mockio-log-src-0-1-3-2": {
       "flake": false,
       "locked": {
-        "lastModified": 1720797072,
-        "narHash": "sha256-7DRUg3yMBFx1P3iyBHoT0W8drOGZkeGUEogGOJgFtZQ=",
+        "lastModified": 1798560655,
+        "narHash": "sha256-bQf5SFCTw3sEejJo0p/zLbJ91zBKBWxJx04z1m3d+3w=",
         "owner": "sixears",
         "repo": "mockio-log",
-        "rev": "01102e2edbc35d978370baf1e5e3760d2d3a6405",
+        "rev": "7ce013a064d45e322fee4318d7d97cff438b7a2e",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.1.3.1",
+        "ref": "r0.1.3.2",
         "repo": "mockio-log",
         "type": "github"
       }
     },
-    "mockio-plus-src-0-3-16-0": {
+    "mockio-plus-src-0-3-16-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1741759860,
-        "narHash": "sha256-VbVYQR+IuOokOtvX130JV09bVOQ0fXrbXxMH8gKM74I=",
+        "lastModified": 1798575033,
+        "narHash": "sha256-ny0NZ3KlKedN9jUZbcBnyk6p2gK7LF9iFfIVnqxgL/Q=",
         "owner": "sixears",
         "repo": "mockio-plus",
-        "rev": "4161b776bfaff44af0988d6ea2bce30b12a8c8f3",
+        "rev": "cfa55fb33a8751ee9e37af82245a9115d36d0c15",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.3.16.0",
+        "ref": "r0.3.16.1",
         "repo": "mockio-plus",
         "type": "github"
       }
@@ -713,36 +730,36 @@
         "type": "github"
       }
     },
-    "monaderror-io-src-1-2-8-0": {
+    "monaderror-io-src-1-3-2-0": {
       "flake": false,
       "locked": {
-        "lastModified": 1776702608,
-        "narHash": "sha256-kXqBEV1tcS7sJvNztbg/pSm9GfRYf5z8ZrAmQo/Jfm0=",
+        "lastModified": 1798556982,
+        "narHash": "sha256-FH2/PzIlpG5pRS/eVLkpLbEcjKCMWYilhSPsk1iFPjE=",
         "owner": "sixears",
         "repo": "monaderror-io",
-        "rev": "3950da5a3c3dd4f09b934c6beb23258d5bf5c7d2",
+        "rev": "3edbefc146d1c20d24c0bc5f0a01531b16eb4a8b",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.2.8.0",
+        "ref": "r1.3.2.0",
         "repo": "monaderror-io",
         "type": "github"
       }
     },
-    "monadio-plus-src-2-6-8-0": {
+    "monadio-plus-src-2-6-9-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1787827298,
-        "narHash": "sha256-xYF8MioAZnxF+sWDuQEDE9O/Re314FlnVHzNnni3h9M=",
+        "lastModified": 1796967029,
+        "narHash": "sha256-j0dqrZUkjOIrgRk6dCIGUfExbpiry2HMC+HeX/3hn20=",
         "owner": "sixears",
         "repo": "monadio-plus",
-        "rev": "9a0b9204885bee54d3a30a71a55937216eeb7acb",
+        "rev": "01145a57885ba8fa608418aa80e5a23e6c2b9d7c",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r2.6.8.0",
+        "ref": "r2.6.9.1",
         "repo": "monadio-plus",
         "type": "github"
       }
@@ -916,19 +933,19 @@
         "type": "github"
       }
     },
-    "pcre-src-0-1-6-0": {
+    "pcre-src-0-1-6-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1758710542,
-        "narHash": "sha256-fv/FKQfUysBgUVbZYSuBmXDoLBHGkMPyoyIfn871I4o=",
+        "lastModified": 1798671113,
+        "narHash": "sha256-Nz+hqkejH6FzR4/vpKcFg/4O8p6xd5ryYyx0wxPZKrw=",
         "owner": "sixears",
         "repo": "pcre",
-        "rev": "96f679e0e0759cb408a27caff2ed52f4922b7a7a",
+        "rev": "1087fca61d990e76a92b5894e3a72691d0b3abf3",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.1.6.0",
+        "ref": "r0.1.6.1",
         "repo": "pcre",
         "type": "github"
       }
@@ -967,19 +984,19 @@
         "type": "github"
       }
     },
-    "rename-src-0-0-1-2": {
+    "rename-src-0-0-1-3": {
       "flake": false,
       "locked": {
-        "lastModified": 1727122723,
-        "narHash": "sha256-pyV2XyAKse2v08305lLhAARofxc9Fpp0kNqQRfcRIR8=",
+        "lastModified": 1798716485,
+        "narHash": "sha256-SUx7i1UZvlliZcwFcgpeAihIHOl/+6Vw1cDJXHgmdj0=",
         "owner": "sixears",
         "repo": "rename",
-        "rev": "5252259cd5cc507c67315f84ea1ad53147d72224",
+        "rev": "59216872b2ba059694705fc60962c8cb16c92a9e",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.0.1.2",
+        "ref": "r0.0.1.3",
         "repo": "rename",
         "type": "github"
       }
@@ -989,12 +1006,13 @@
         "acct-src-0-0-1-0": "acct-src-0-0-1-0",
         "aeson-plus-src-0-0-0-1": "aeson-plus-src-0-0-0-1",
         "atreus-src-1-0-2-1": "atreus-src-1-0-2-1",
+        "base-plus-src-0-0-11-0": "base-plus-src-0-0-11-0",
         "base0-src-0-0-5-0": "base0-src-0-0-5-0",
         "base0t-src-0-0-1-14": "base0t-src-0-0-1-14",
         "base1-src-0-0-12-0": "base1-src-0-0-12-0",
         "base1t-src-0-0-6-0": "base1t-src-0-0-6-0",
         "boundedn-src-1-1-8-0": "boundedn-src-1-1-8-0",
-        "brian-src-0-0-3-0": "brian-src-0-0-3-0",
+        "brian-src-0-0-3-1": "brian-src-0-0-3-1",
         "columnify-src-0-0-2-1": "columnify-src-0-0-2-1",
         "containers-plus-src-0-0-13-0": "containers-plus-src-0-0-13-0",
         "date-imprecise-src-1-0-1-0": "date-imprecise-src-1-0-1-0",
@@ -1008,28 +1026,28 @@
         "file-split-src-1-0-2-1": "file-split-src-1-0-2-1",
         "finite-list-src-0-0-1-0": "finite-list-src-0-0-1-0",
         "flake-utils": "flake-utils",
-        "fpath-src-1-3-7-1": "fpath-src-1-3-7-1",
-        "fstat-src-1-0-4-0": "fstat-src-1-0-4-0",
-        "handbrake-src-1-0-3-1": "handbrake-src-1-0-3-1",
+        "fpath-src-1-3-9-0": "fpath-src-1-3-9-0",
+        "fstat-src-1-0-4-1": "fstat-src-1-0-4-1",
+        "handbrake-src-1-0-3-3": "handbrake-src-1-0-3-3",
         "has-callstack-src-1-0-2-0": "has-callstack-src-1-0-2-0",
-        "hix-src-0-1-7-0": "hix-src-0-1-7-0",
+        "hix-src-0-1-7-1": "hix-src-0-1-7-1",
         "hostsdb-src-0-1-1-4": "hostsdb-src-0-1-1-4",
         "htinydns-src-0-1-1-3": "htinydns-src-0-1-1-3",
         "http-plus-src-0-0-1-0": "http-plus-src-0-0-1-0",
         "hxrandr-src-0-0-0-0": "hxrandr-src-0-0-0-0",
         "index-src-1-0-1-26": "index-src-1-0-1-26",
         "ip4-src-0-0-2-0": "ip4-src-0-0-2-0",
-        "log-plus-src-0-0-5-0": "log-plus-src-0-0-5-0",
+        "log-plus-src-1-0-0-0": "log-plus-src-1-0-0-0",
         "mac-address-src-0-0-1-0": "mac-address-src-0-0-1-0",
-        "minfo-src-1-0-3-7": "minfo-src-1-0-3-7",
-        "mockio-cmds-inetutils-src-1-0-0-2": "mockio-cmds-inetutils-src-1-0-0-2",
-        "mockio-cmds-rsync-src-1-0-0-1": "mockio-cmds-rsync-src-1-0-0-1",
-        "mockio-cmds-util-linux-src-1-0-1-3": "mockio-cmds-util-linux-src-1-0-1-3",
-        "mockio-log-src-0-1-3-1": "mockio-log-src-0-1-3-1",
-        "mockio-plus-src-0-3-16-0": "mockio-plus-src-0-3-16-0",
+        "minfo-src-1-0-3-8": "minfo-src-1-0-3-8",
+        "mockio-cmds-inetutils-src-1-0-0-3": "mockio-cmds-inetutils-src-1-0-0-3",
+        "mockio-cmds-rsync-src-1-0-0-2": "mockio-cmds-rsync-src-1-0-0-2",
+        "mockio-cmds-util-linux-src-1-0-1-4": "mockio-cmds-util-linux-src-1-0-1-4",
+        "mockio-log-src-0-1-3-2": "mockio-log-src-0-1-3-2",
+        "mockio-plus-src-0-3-16-1": "mockio-plus-src-0-3-16-1",
         "mockio-src-0-0-6-0": "mockio-src-0-0-6-0",
-        "monaderror-io-src-1-2-8-0": "monaderror-io-src-1-2-8-0",
-        "monadio-plus-src-2-6-8-0": "monadio-plus-src-2-6-8-0",
+        "monaderror-io-src-1-3-2-0": "monaderror-io-src-1-3-2-0",
+        "monadio-plus-src-2-6-9-1": "monadio-plus-src-2-6-9-1",
         "more-unicode-src-0-0-27-0": "more-unicode-src-0-0-27-0",
         "natural-src-0-1-2-0": "natural-src-0-1-2-0",
         "network-plus-src-0-0-1-0": "network-plus-src-0-0-1-0",
@@ -1040,19 +1058,19 @@
         "parsec-plus-base-src-1-0-5-23": "parsec-plus-base-src-1-0-5-23",
         "parsec-plus-src-1-1-1-44": "parsec-plus-src-1-1-1-44",
         "parser-plus-src-1-0-7-29": "parser-plus-src-1-0-7-29",
-        "pcre-src-0-1-6-0": "pcre-src-0-1-6-0",
+        "pcre-src-0-1-6-1": "pcre-src-0-1-6-1",
         "proclib-src-3-2-4-0": "proclib-src-3-2-4-0",
         "quasiquoting-src-1-0-1-32": "quasiquoting-src-1-0-1-32",
-        "rename-src-0-0-1-2": "rename-src-0-0-1-2",
+        "rename-src-0-0-1-3": "rename-src-0-0-1-3",
         "single-src-0-0-1-0": "single-src-0-0-1-0",
         "srt-adjust-src-1-0-0-7": "srt-adjust-src-1-0-0-7",
-        "stdmain-src-1-6-4-1": "stdmain-src-1-6-4-1",
-        "tasty-plus-src-1-5-4-0": "tasty-plus-src-1-5-4-0",
+        "stdmain-src-1-6-4-2": "stdmain-src-1-6-4-2",
+        "tasty-plus-src-1-5-6-0": "tasty-plus-src-1-5-6-0",
         "textual-plus-src-1-1-4-0": "textual-plus-src-1-1-4-0",
         "tfmt-src-0-3-1-0": "tfmt-src-0-3-1-0",
         "trifecta-plus-src-0-0-1-0": "trifecta-plus-src-0-0-1-0",
         "tuple-plus-src-0-0-1-0": "tuple-plus-src-0-0-1-0",
-        "vidtools-src-0-0-2-0": "vidtools-src-0-0-2-0",
+        "vidtools-src-0-0-2-1": "vidtools-src-0-0-2-1",
         "while-src-0-0-0-1": "while-src-0-0-0-1",
         "yaml-plus-src-1-0-1-1": "yaml-plus-src-1-0-1-1"
       }
@@ -1091,36 +1109,36 @@
         "type": "github"
       }
     },
-    "stdmain-src-1-6-4-1": {
+    "stdmain-src-1-6-4-2": {
       "flake": false,
       "locked": {
-        "lastModified": 1788716637,
-        "narHash": "sha256-oh5hR3WDsNSG9Ef6qqJeiiTPwumnPdD0/Q4MBDbuncQ=",
+        "lastModified": 1798581379,
+        "narHash": "sha256-WOCiiw5BdSm6C6ELt8umhxNKauxpXuRC9E4WMzScfeg=",
         "owner": "sixears",
         "repo": "stdmain",
-        "rev": "0a857d2ca35b5b57c1958444d210994b51d61f25",
+        "rev": "1906288c2d84db5c0cebb200613f9ac0ef910ee3",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.6.4.1",
+        "ref": "r1.6.4.2",
         "repo": "stdmain",
         "type": "github"
       }
     },
-    "tasty-plus-src-1-5-4-0": {
+    "tasty-plus-src-1-5-6-0": {
       "flake": false,
       "locked": {
-        "lastModified": 1787475527,
-        "narHash": "sha256-tpK6QgaxQOiNIwaeC5wfZ/uSJ95v1xLspNzk6mxxgWQ=",
+        "lastModified": 1791581445,
+        "narHash": "sha256-xio7WA7pwYQiH8Io2SnIIec4IsS+9i4mxYwBNxWbAkA=",
         "owner": "sixears",
         "repo": "tasty-plus",
-        "rev": "9eb53db8f2b15665329d897bf8733f25a2159bf3",
+        "rev": "bfdf5bf5ad350d9ef2ba2cba6d895ea9364f488c",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r1.5.4.0",
+        "ref": "r1.5.6.0",
         "repo": "tasty-plus",
         "type": "github"
       }
@@ -1193,19 +1211,19 @@
         "type": "github"
       }
     },
-    "vidtools-src-0-0-2-0": {
+    "vidtools-src-0-0-2-1": {
       "flake": false,
       "locked": {
-        "lastModified": 1785867511,
-        "narHash": "sha256-Ws6Y9G/Dgy7h38nIjCCq53tTgzlS41XN78Usvn+yN90=",
+        "lastModified": 1798668638,
+        "narHash": "sha256-32Te0oce7O7E3xtnJboEaFDDPXhyJibEUZI/A4LvEhM=",
         "owner": "sixears",
         "repo": "vidtools",
-        "rev": "89e1b096843913fb3130991d2c87eb015b193a7e",
+        "rev": "b6a510453c0fe1e6d8c3f19d33876df754d2ce57",
         "type": "github"
       },
       "original": {
         "owner": "sixears",
-        "ref": "r0.0.2.0",
+        "ref": "r0.0.2.1",
         "repo": "vidtools",
         "type": "github"
       }
